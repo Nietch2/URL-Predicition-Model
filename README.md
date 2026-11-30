@@ -118,7 +118,7 @@ Tree split analysis reveals that classification is anchored by a mix of lexical 
 Clone the repository and install required dependencies:
 
 ```bash
-git clone [https://github.com/Nietch2/URL-Prediction-Model.git](https://github.com/Nietch2/URL-Prediction-Model.git)
+git clone https://github.com/Nietch2/URL-Prediction-Model.git
 cd URL-Prediction-Model
 
 python -m venv venv
